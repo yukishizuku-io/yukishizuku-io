@@ -11,8 +11,7 @@
 ---
 
 ### about me
-
-hi, i'm **Somaia Islam Zaara**, a 2nd semester Software Engineering student at Daffodil International University. i learn by building weird little things, breaking them, and reading the docs afterwards.
+Hi, I'm **Somaia Islam Zaara**, a 2nd semester Software Engineering student at Daffodil International University. I learn by building weird little things, breaking them, and reading the docs afterwards.
 
 - 🐱 [Meowty's Miumiu](https://yukishizuku-io.github.io/meowty-s_miumiu/), an ASCII cat that builds itself out of noise
 - ❄️ [poisonquinn](https://yukishizuku-io.github.io/poisonquinn/), my portfolio
